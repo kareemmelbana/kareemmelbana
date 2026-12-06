@@ -100,5 +100,3 @@ My personal portfolio showcasing my skills, experience, and selected projects.
 <p align="center">
   <i>Building, learning, and improving — one project at a time.</i>
 </p>
-
-![Profile Views](https://komarev.com/ghpvc/?username=kareemmelbana&label=Profile%20Views&color=7C3AED&style=flat)
