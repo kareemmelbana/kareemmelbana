@@ -2,15 +2,17 @@
 
 ### Software Engineer | Computer Science Student
 
-I'm a Computer Science student at **Mansoura University**, passionate about building modern web applications and creating meaningful digital experiences.
+I'm a Computer Science student at **Mansoura University** and a passionate Software Engineer focused on building modern, responsive, and user-centered web applications.
 
-- 🎓 Computer Science Student – Mansoura University.
-- 💻 Freelance Software Developer since December 2025.
-- 🤝 Worked with 15+ clients on freelance platforms.
-- ⚛️ Completed DEPI – React Frontend Development Track.
-- 🚀 Interested in Software Engineering and Full-Stack Development.
-- 🌱 Currently exploring React, Supabase, and Backend Development.
+I combine technical knowledge with hands-on freelance experience to transform ideas into functional digital products. I enjoy solving problems, writing clean code, and continuously exploring new technologies to improve my development skills.
 
+- 🎓 Pursuing a Computer Science degree at Mansoura University.
+- 💻 Freelance Software Developer with experience delivering real-world web projects.
+- 🤝 Successfully collaborated with 15+ clients across freelance platforms.
+- ⚛️ Completed the DEPI React Frontend Development Track.
+- 🛠️ Experienced in building interactive interfaces using React and modern frontend technologies.
+- 🌱 Continuously expanding my skills in Software Engineering, Backend Development, and Full-Stack technologies.
+- 🎯 Focused on writing maintainable code and building practical solutions that deliver value.
 ---
 
 ## 🌐 Connect With Me
