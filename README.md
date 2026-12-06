@@ -83,17 +83,17 @@ My personal portfolio showcasing my skills, experience, and selected projects.
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kareemmelbana&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=kareemmelbana&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=kareemmelbana&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kareemmelbana&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=kareemmelbana&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
 ---
 
 ## 📈 Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=kareemmelbana&theme=tokyo-night&hide_border=true)
+![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kareemmelbana&theme=tokyo-night&hide_border=true)
 
 ---
 
