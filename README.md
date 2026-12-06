@@ -1,98 +1,104 @@
-# Hi there, I'm Kareem Elbana 👋
+# 👋 Hi, I'm Kareem Elbana
 
-### Software Engineer | Computer Science Student | Frontend Developer
+### Software Engineer | Computer Science Student
 
-I'm a Computer Science student at **Mansoura University**, passionate about building modern, responsive, and user-friendly web applications.
+I'm a Computer Science student at **Mansoura University**, passionate about building modern web applications and creating meaningful digital experiences.
 
-I enjoy turning ideas into practical digital experiences, exploring new technologies, and continuously improving my software development skills.
-
-- 🎓 Studying Computer Science at Mansoura University.
-- 💻 Interested in Software Engineering and Web Development.
-- ⚛️ Completed the DEPI React Frontend Development Track.
-- 🚀 Freelance Developer since December 2025.
-- 🤝 Worked with 15+ clients on different projects.
-- 🌱 Currently improving my React skills and exploring Supabase.
+- 🎓 Computer Science Student – Mansoura University.
+- 💻 Freelance Software Developer since December 2025.
+- 🤝 Worked with 15+ clients on freelance platforms.
+- ⚛️ Completed DEPI – React Frontend Development Track.
+- 🚀 Interested in Software Engineering and Full-Stack Development.
+- 🌱 Currently exploring React, Supabase, and Backend Development.
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/kareem-elbana-cs](https://www.linkedin.com/in/kareem-elbana-cs)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://kareemelbana-portfolio.vercel.app/](https://kareemelbana-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>   \</a>   \<a href="[https://github.com/kareemmelbana](https://github.com/kareemmelbana)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kareem-elbana-cs)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://kareemelbana-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kareemmelbana)
 
 ---
 
-## 🛠️ Technologies & Tools
+## 💻 Tech Stack
 
-### Programming Languages
+**Programming Languages**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cs,cpp,js,ts,python](https://skillicons.dev/icons?i=cs,cpp,js,ts,python)" />
-\</p>
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Frontend Development
+**Frontend Development**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### Tools & Platforms
+**Tools & Technologies**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,supabase,vercel](https://skillicons.dev/icons?i=git,github,vscode,supabase,vercel)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### Specialty Burger
+### 🍔 Specialty Burger
 
-A restaurant website with an integrated admin dashboard for managing products, categories, and orders.
+Restaurant website with an integrated admin dashboard.
 
-- React & modern frontend technologies.
+- Product and category management.
+- Order management dashboard.
 - Supabase integration.
-- Admin dashboard and product management.
+- Responsive user interface.
 
-🔗 [Live Website](https://specialty-burger.vercel.app/) | [Admin Dashboard](https://specialty-burger-dashboard-ten.vercel.app/)
+[Live Website](https://specialty-burger.vercel.app/) | [Admin Dashboard](https://specialty-burger-dashboard-ten.vercel.app/)
 
-### E-Commerce Storefront
+### 🛒 E-Commerce Storefront
 
-A responsive e-commerce frontend featuring product browsing, shopping cart functionality, and checkout UI.
+A modern frontend e-commerce application featuring:
 
-- React
-- React Router
-- Redux Toolkit
-- Tailwind CSS
-- Framer Motion
+- Product browsing and filtering.
+- Shopping cart using Redux Toolkit.
+- Product details and modal interactions.
+- Checkout interface.
+- Responsive design and animations.
 
-### Personal Portfolio
+**Technologies:** React, Redux Toolkit, React Router, Tailwind CSS, Framer Motion.
 
-My personal portfolio showcasing my skills, projects, and development journey.
+### 🌐 Personal Portfolio
 
-🔗 [Visit Portfolio](https://kareemelbana-portfolio.vercel.app/)
+My personal portfolio showcasing my skills, experience, and selected projects.
 
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=kareemmelbana&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=kareemmelbana\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>   \<img width="49%" src="[https://streak-stats.demolab.com?user=kareemmelbana&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kareemmelbana\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
-
-\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kareemmelbana&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kareemmelbana\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
+[Visit Portfolio](https://kareemelbana-portfolio.vercel.app/)
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=kareemmelbana&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=kareemmelbana\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Graph"/>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kareemmelbana&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=kareemmelbana&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kareemmelbana&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Great software is built through continuous learning, curiosity, and consistency."\</i>
-\</p>
+## 📈 Contribution Graph
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=kareemmelbana&label=Profile%20Views&color=6366f1&style=flat](https://komarev.com/ghpvc/?username=kareemmelbana\&label=Profile%20Views\&color=6366f1\&style=flat)" alt="Profile Views"/>
-\</p>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=kareemmelbana&theme=tokyo-night&hide_border=true)
+
+---
+
+<p align="center">
+  <i>Building, learning, and improving — one project at a time.</i>
+</p>
+
+![Profile Views](https://komarev.com/ghpvc/?username=kareemmelbana&label=Profile%20Views&color=7C3AED&style=flat)
